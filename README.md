@@ -1,6 +1,6 @@
 # adventureworks-sales-dashboard
 -AdventureWorks sales analysis dashboard built in Power BI
-https://github.com/Halah200/adventureworks-sales-dashboard/blob/main/3.%20screenshots/Screenshot%202026-12-1.png 
+3. screenshots/Screenshot 2026-12-1.png
 # Business Questions
 The company has experienced revenue growth, while management wants to understand whether this growth is translating into profitability at the same pace. There are also performance differences across regions and products, which calls for analyzing sales, profitability, and customers to identify the key drivers and support data-driven decisions.
 ## Tools Used
